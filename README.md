@@ -1,4 +1,9 @@
 # Olist E-commerce Dashboard - Power BI
+![Overview](Overview.png)
+![Sales & Revenue](Sales%20%26%20Revenue.png)
+![Customers](customers.png)
+![Products](products.png)
+
 
 This is my second Power BI project. I didn't want to do another clean tutorial dataset, so I picked Olist from Brazil. It's real data, and it was messy.
 
